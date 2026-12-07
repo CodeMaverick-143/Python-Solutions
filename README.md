@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 19 | 14 |
+| 20 | 14 |
 
 ---
 
@@ -22,7 +22,7 @@
 - [greedy](#greedy) (2)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (13)
-- [math](#math) (4)
+- [math](#math) (5)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (1)
 - [strings](#strings) (1)
@@ -112,6 +112,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 151A | [Soft Drinking](https://codeforces.com/contest/151/problem/A) | 800 | [PyPy 3-64](https://github.com/CodeMaverick-143/Python-Solutions/blob/HEAD/151/A%20-%20Soft%20Drinking/solution.txt) |
+| 1374A | [Required Remainder](https://codeforces.com/contest/1374/problem/A) | 800 | [PyPy 3-64](https://github.com/CodeMaverick-143/Python-Solutions/blob/HEAD/1374/A%20-%20Required%20Remainder/solution.txt) |
 | 1520D | [Same Differences](https://codeforces.com/contest/1520/problem/D) | 1200 | [PyPy 3-64](https://github.com/CodeMaverick-143/Python-Solutions/blob/HEAD/1520/D%20-%20Same%20Differences/solution.txt) |
 | 1999A | [A+B Again?](https://codeforces.com/contest/1999/problem/A) | 800 | [Python 3](https://github.com/CodeMaverick-143/Python-Solutions/blob/HEAD/1999/A%20-%20A%2BB%20Again%3F/solution.py) |
 | 2292A | [Picnic for Two](https://codeforces.com/contest/2292/problem/A) | Unrated | [PyPy 3-64](https://github.com/CodeMaverick-143/Python-Solutions/blob/HEAD/2292/A%20-%20Picnic%20for%20Two/solution.txt) |
